@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="Discover movies with transparent, content-based recommendations.">
+  <title>Reel Good — Movie Recommendation System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar" aria-label="App information">
+      <a class="brand" href="#" aria-label="Reel Good home"><span class="brand-mark">▶</span><span>reel good<span class="brand-dot">.</span></span></a>
+      <div class="side-label">PROJECT / 03</div>
+      <h1>Your next<br>favorite is<br><span>out there.</span></h1>
+      <p class="intro">A movie recommendation engine that learns what you like and shows its reasoning.</p>
+      <div class="side-divider"></div>
+      <div class="side-label">HOW IT PICKS</div>
+      <ul class="features">
+        <li><span class="feature-icon">⌕</span><span><b>Content-based</b><small>Matches genres & themes</small></span></li>
+        <li><span class="feature-icon">♡</span><span><b>Your taste profile</b><small>Built from your favorites</small></span></li>
+        <li><span class="feature-icon">◎</span><span><b>Explainable scores</b><small>See why each film fits</small></span></li>
+      </ul>
+      <div class="side-bottom"><span class="status-dot"></span> ENGINE READY <span class="version">V1.0</span></div>
+    </aside>
+    <section class="workspace" aria-label="Movie recommendations">
+      <header class="topbar"><div class="breadcrumb">PLAYGROUND <span>/</span> RECOMMENDER</div><button class="reset-button" id="reset-button" type="button"><span>↻</span> Reset taste</button></header>
+      <div class="content">
+        <section class="hero">
+          <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> YOUR PERSONAL MOVIE GUIDE</div><h2>Find something<br><span>worth watching.</span></h2><p>Pick a few films you love. We'll find the next one you might love too.</p></div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-star star-one">✦</div><div class="art-star star-two">✧</div><div class="ticket"><span>REEL<br>GOOD</span><b>▶</b><small>YOUR NEXT FILM</small></div></div>
+        </section>
+        <section class="taste-section" aria-labelledby="taste-title">
+          <div class="section-heading"><div><div class="section-kicker">STEP 01</div><h3 id="taste-title">Pick your favorites</h3></div><span class="selection-count" id="selection-count">0 selected</span></div>
+          <p class="section-description">Choose at least one movie you've enjoyed. Select more for recommendations tuned to your taste.</p>
+          <div class="movie-grid" id="movie-grid" aria-label="Choose favorite movies"></div>
+        </section>
+        <section class="results-section" aria-labelledby="results-title">
+          <div class="results-header"><div><div class="section-kicker">STEP 02</div><h3 id="results-title">Picked for you <span class="sparkle">✦</span></h3></div><span class="result-note" id="result-note">Waiting for your picks</span></div>
+          <div class="results-grid" id="results-grid" aria-live="polite"></div>
+        </section>
+        <footer class="footnote">CONTENT-BASED FILTERING <span>·</span> YOUR PICKS STAY IN THIS BROWSER</footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
